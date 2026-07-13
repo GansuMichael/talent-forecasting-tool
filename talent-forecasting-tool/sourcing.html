@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Internal Talent Sourcing</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>TFISS</h2>
+
+        <ul>
+
+            <li><a href="index.html">Dashboard</a></li>
+
+            <li><a href="employees.html">Employees</a></li>
+
+            <li><a href="skills.html">Skills</a></li>
+
+            <li><a href="forecasting.html">Forecasting</a></li>
+
+            <li><a href="sourcing.html">Talent Sourcing</a></li>
+
+            <li><a href="reports.html">Reports</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <header>
+
+            <h1>Internal Talent Sourcing</h1>
+
+        </header>
+
+        <!-- Job Requirement Form -->
+
+        <div class="card">
+
+            <h2>Vacant Position</h2>
+
+            <br>
+
+            <form id="jobForm">
+
+                <input
+                    type="text"
+                    id="jobTitle"
+                    placeholder="Job Title"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="department"
+                    placeholder="Department"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="experience"
+                    placeholder="Minimum Experience (Years)"
+                >
+
+                <input
+                    type="number"
+                    id="performance"
+                    step="0.1"
+                    min="0"
+                    max="5"
+                    placeholder="Minimum Performance"
+                >
+
+                <input
+                    type="number"
+                    id="potential"
+                    step="0.1"
+                    min="0"
+                    max="5"
+                    placeholder="Minimum Potential"
+                >
+
+                <button type="submit">
+
+                    Find Best Candidates
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <br>
+
+        <!-- Results -->
+
+        <div class="table-section">
+
+            <h2>Recommended Candidates</h2>
+
+            <br>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Rank</th>
+
+                        <th>Name</th>
+
+                        <th>Department</th>
+
+                        <th>Position</th>
+
+                        <th>Experience</th>
+
+                        <th>Performance</th>
+
+                        <th>Potential</th>
+
+                        <th>Match %</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="candidateTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/sourcingEngine.js"></script>
+
+</body>
+</html>

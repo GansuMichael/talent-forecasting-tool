@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Talent Forecasting</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<h2>TFISS</h2>
+
+<ul>
+
+<li>
+<a href="index.html">
+Dashboard
+</a>
+</li>
+
+
+<li>
+<a href="employees.html">
+Employees
+</a>
+</li>
+
+<li>
+    <a href="skills.html">
+        Skills
+    </a>
+</li>
+
+<li>
+<a href="forecasting.html">
+Forecasting
+</a>
+</li>
+
+
+<li>
+<a href="sourcing.html">
+Talent Sourcing
+</a>
+</li>
+
+
+<li>
+<a href="reports.html">
+Reports
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+
+
+<!-- Main Content -->
+
+
+<main class="main">
+
+
+<header>
+
+<h1>
+Workforce Forecasting
+</h1>
+
+
+<button id="runForecast">
+
+Run Forecast
+
+</button>
+
+
+</header>
+
+
+
+<section class="cards">
+
+
+<div class="card">
+
+<h3>
+Current Employees
+</h3>
+
+<h2 id="currentEmployees">
+0
+</h2>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Future Workforce Need
+</h3>
+
+<h2 id="futureNeed">
+0
+</h2>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Talent Shortage
+</h3>
+
+<h2 id="talentShortage">
+0
+</h2>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Critical Departments
+</h3>
+
+<h2 id="criticalDepartments">
+0
+</h2>
+
+</div>
+
+
+</section>
+
+
+
+<div class="table-section">
+
+
+<h2>
+Forecast Results
+</h2>
+
+
+<br>
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+<th>
+Department
+</th>
+
+
+<th>
+Current Staff
+</th>
+
+
+<th>
+Expected Growth %
+</th>
+
+
+<th>
+Future Need
+</th>
+
+
+<th>
+Talent Gap
+</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody id="forecastTable">
+
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+</main>
+
+
+</div>
+
+
+
+<script src="js/storage.js"></script>
+
+<script src="js/forecastingEngine.js"></script>
+
+
+</body>
+
+</html>s

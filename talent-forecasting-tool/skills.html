@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Skills Management</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>TFISS</h2>
+
+        <ul>
+
+            <li><a href="index.html">Dashboard</a></li>
+
+            <li><a href="employees.html">Employees</a></li>
+
+            <li><a href="skills.html">Skills</a></li>
+
+            <li><a href="forecasting.html">Forecasting</a></li>
+
+            <li><a href="sourcing.html">Talent Sourcing</a></li>
+
+            <li><a href="reports.html">Reports</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <header>
+
+            <h1>Employee Skills Management</h1>
+
+        </header>
+
+        <!-- Assign Skill -->
+
+        <div class="card">
+
+            <h2>Assign Skill</h2>
+
+            <br>
+
+            <form id="skillForm">
+
+                <label>
+
+                    Employee
+
+                </label>
+
+                <select id="employeeSelect" required>
+
+                    <option value="">
+
+                        Select Employee
+
+                    </option>
+
+                </select>
+
+                <label>
+
+                    Skill Name
+
+                </label>
+
+                <input
+
+                    type="text"
+
+                    id="skillName"
+
+                    placeholder="Example: JavaScript"
+
+                    required
+
+                >
+
+                <label>
+
+                    Skill Category
+
+                </label>
+
+                <select id="skillCategory">
+
+                    <option>Technical</option>
+
+                    <option>Leadership</option>
+
+                    <option>Business</option>
+
+                    <option>Communication</option>
+
+                    <option>Finance</option>
+
+                    <option>Operations</option>
+
+                    <option>HR</option>
+
+                    <option>Marketing</option>
+
+                    <option>Sales</option>
+
+                </select>
+
+                <label>
+
+                    Skill Level
+
+                </label>
+
+                <select id="skillLevel">
+
+                    <option value="1">
+
+                        Beginner
+
+                    </option>
+
+                    <option value="2">
+
+                        Basic
+
+                    </option>
+
+                    <option value="3">
+
+                        Intermediate
+
+                    </option>
+
+                    <option value="4">
+
+                        Advanced
+
+                    </option>
+
+                    <option value="5">
+
+                        Expert
+
+                    </option>
+
+                </select>
+
+                <button type="submit">
+
+                    Assign Skill
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <br>
+
+        <!-- Skills Table -->
+
+        <div class="table-section">
+
+            <h2>Employee Skills Inventory</h2>
+
+            <br>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>Employee</th>
+
+                    <th>Department</th>
+
+                    <th>Skill</th>
+
+                    <th>Category</th>
+
+                    <th>Level</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody id="skillsTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/storage.js"></script>
+
+<script src="js/utils.js"></script>
+
+<script src="js/skillsService.js"></script>
+
+<script src="js/skillsPage.js"></script>
+
+</body>
+
+</html>

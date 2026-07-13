@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talent Forecast & Internal Sourcing System</title>
+
+    <meta name="description" content="Monitor and manage your poultry farm with real-time production, profit, and analytics.">
+    <meta name="keywords" content="Human Resources Management,Skills, Employees, Internal Employee Forecasting, Internal Employee Sourcing, Executive Human Resources, Analytics, Dashboard">
+    <meta name="author" content="GANSU Whesu Michael">
+    
+    <!-- Favicon & Shortcut Icon -->
+    <link rel="icon" href="assets/gansu-logo.png" type="image/png">
+    <link rel="shortcut icon" href="assets/gansu-logo.png" type="image/png">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>TFISS</h2>
+
+        <ul>
+
+            <li><a href="index.html">Dashboard</a></li>
+
+            <li><a href="employees.html">Employees</a></li>
+
+            <li><a href="skills.html">Skills</a></li>
+
+            <li><a href="forecasting.html">Forecasting</a></li>
+
+            <li><a href="sourcing.html">Talent Sourcing</a></li>
+
+            <li><a href="reports.html">Reports</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main">
+
+        <header>
+
+            <h1>Talent Forecast Dashboard</h1>
+
+            <button id="addEmployeeBtn">
+                + Add Employee
+            </button>
+
+        </header>
+
+        <!-- KPI Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Employees</h3>
+                <h2 id="totalEmployees">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>High Performers</h3>
+                <h2 id="highPerformers">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Promotion Ready</h3>
+                <h2 id="promotionReady">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Critical Skill Gaps</h3>
+                <h2 id="skillGap">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+
+        <section class="charts">
+
+            <div class="chart-box">
+
+                <h3>Department Distribution</h3>
+
+                <canvas id="departmentChart"></canvas>
+
+            </div>
+
+            <div class="chart-box">
+
+                <h3>Performance Distribution</h3>
+
+                <canvas id="performanceChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- Recent Employees -->
+
+        <section class="table-section">
+
+            <h2>Recent Employees</h2>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Name</th>
+
+                    <th>Department</th>
+
+                    <th>Position</th>
+
+                    <th>Performance</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody id="employeeTable">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

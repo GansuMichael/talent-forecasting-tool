@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HR Reports</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>TFISS</h2>
+
+        <ul>
+
+            <li><a href="index.html">Dashboard</a></li>
+
+            <li><a href="employees.html">Employees</a></li>
+
+            <li><a href="skills.html">Skills</a></li>
+
+            <li><a href="forecasting.html">Forecasting</a></li>
+
+            <li><a href="sourcing.html">Talent Sourcing</a></li>
+
+            <li><a href="reports.html">Reports</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <header>
+
+            <h1>HR Analytics & Reports</h1>
+
+        </header>
+
+        <!-- KPI Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Employees</h3>
+                <h2 id="totalEmployees">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Average Performance</h3>
+                <h2 id="averagePerformance">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Promotion Ready</h3>
+                <h2 id="promotionReady">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>High Potential</h3>
+                <h2 id="highPotential">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+
+        <section class="charts">
+
+            <div class="chart-box">
+
+                <h3>Department Distribution</h3>
+
+                <canvas id="departmentChart"></canvas>
+
+            </div>
+
+            <div class="chart-box">
+
+                <h3>Performance Distribution</h3>
+
+                <canvas id="performanceChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- Employee Report -->
+
+        <div class="table-section">
+
+            <h2>Talent Inventory</h2>
+
+            <br>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>Name</th>
+
+                    <th>Department</th>
+
+                    <th>Position</th>
+
+                    <th>Experience</th>
+
+                    <th>Performance</th>
+
+                    <th>Potential</th>
+
+                    <th>Readiness</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody id="reportTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/reports.js"></script>
+
+</body>
+
+</html>
